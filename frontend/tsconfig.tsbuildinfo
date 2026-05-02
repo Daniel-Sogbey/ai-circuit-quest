@@ -1,0 +1,1 @@
+{"root":["./src/lib/api.ts","./src/lib/circuitsolver.ts","./src/lib/evaluation.ts","./src/types/circuit.ts","./src/app.tsx","./src/main.tsx","./src/components/aichatpanel.tsx","./src/components/challengepanel.tsx","./src/components/circuitcanvas.tsx","./src/components/predictionpanel.tsx","./src/components/teacherpanel.tsx"],"version":"5.9.3"}
